@@ -1,0 +1,38 @@
+
+yt-dlp                
+pydub                 
+ffmpeg-python            
+
+openai-whisper         
+torch                
+torchaudio             
+
+deep-translator     
+
+
+langchain
+langchain-core
+langchain-community
+langchain-mistralai      # LangChain wrapper for Mistral API
+mistralai            # Official Mistral Python client
+
+# ── RAG Pipeline ──────────────────────────────────────────────────────────────
+chromadb                  # Local vector store
+sentence-transformers     # HuggingFace embedding models
+langchain-huggingface     # LangChain ↔ HuggingFace embeddings bridge
+huggingface-hub          # Model downloading from HuggingFace Hub
+tiktoken               # Token counting for text splitting
+
+# ── Streamlit UI ──────────────────────────────────────────────────────────────
+streamlit
+streamlit-extras          # Additional Streamlit widgets / utilities
+watchdog                # File-change watcher (improves Streamlit hot-reload)
+
+
+reportlab                 
+fpdf2                    
+
+python-dotenv         
+numpy
+tqdm                   
+requests
