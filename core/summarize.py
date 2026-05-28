@@ -61,7 +61,7 @@ def generate_title(transcipt : str) -> str:
     title_chain = (
         RunnablePassthrough() | RunnableLambda(lambda x:{"text":x}) | 
         ChatPromptTemplate.from_messages([
-             (
+            (
                 "system",
                 "Based on the meeting transcript, generate a short professional meeting title "
                 "(max 8 words). Only return the title, nothing else.",
