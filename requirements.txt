@@ -36,3 +36,4 @@ python-dotenv
 numpy
 tqdm                   
 requests
+langchain-chroma         # LangChain ↔ ChromaDB bridge
