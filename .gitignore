@@ -1,14 +1,38 @@
 .env
 .env.example
 
-
-.venv
-__pycache__
+# Virtual env and Python cache
+.venv/
+venv/
+__pycache__/
 *.pyc
 *.pyo
+*.pyd
+
+# Editor/tooling
 .DS_Store
-.idea
-.vscode
-logs
+.idea/
+.vscode/
+logs/
 *.log
+
+# Local app runtime artifacts
+downloads/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*.sqlite3
+*.bin
+
+# Common generated folders
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
 
